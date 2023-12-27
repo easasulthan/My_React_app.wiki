@@ -28,6 +28,7 @@ Q3: Jenkins
 2. Configure Jenkins with the user name of your register number and take the screenshot of the homepage
 ![IMG-20231227-WA0041](https://github.com/easasulthan/My_React_app/assets/153167327/db7580dc-8145-4a31-bffb-c58d3c64b659)
 3. Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
+![IMG-20231227-WA0043](https://github.com/easasulthan/My_React_app/assets/153167327/5fa921fe-0e02-415f-b15f-814c4db80c0f)
 
 Q4: Create react app
 1. Create a basic react app
